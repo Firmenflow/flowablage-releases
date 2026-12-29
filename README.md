@@ -15,7 +15,7 @@ Alle veröffentlichten Versionen stehen unter [Releases](https://github.com/Firm
 
 ## Prüfen (SHA-256)
 
-Zu jedem Release gehört eine Datei `SHA256SUMS.txt` sowie eine Prüfsummen-Tabelle in den Release-Notizen. Selbst prüfen in PowerShell (ohne Zusatz-Tool):
+Zu jedem Release gehört eine Datei `SHA256SUMS.txt` mit den Prüfsummen beider Pakete. Selbst prüfen in PowerShell (ohne Zusatz-Tool):
 
 ```powershell
 Get-FileHash ~/Downloads/FlowSort_<Version>_x64-setup.exe -Algorithm SHA256
@@ -25,11 +25,11 @@ Stimmt der Hash exakt überein, liegt das unveränderte Originalpaket vor.
 
 ## Windows SmartScreen
 
-FlowSort besitzt noch kein kommerzielles Code-Signatur-Zertifikat. Beim ersten Start kann Windows „Der Computer wurde durch Windows geschützt“ anzeigen. Klicke auf **Weitere Informationen** und anschließend auf **Trotzdem ausführen**.
+FlowSort besitzt noch kein kommerzielles Code-Signatur-Zertifikat. Beim ersten Start kann Windows „Der Computer wurde durch Windows geschützt“ anzeigen. Hast du die Datei selbst von dieser Seite geladen, klicke auf **Weitere Informationen** und anschließend auf **Trotzdem ausführen**. Dateien aus anderen Quellen bitte nicht starten.
 
 ## Updates
 
-FlowSort fragt höchstens einmal alle 24 Stunden per HTTPS bei `Firmenflow/flowsort-releases` nach neuen Versionen und weist direkt in der App auf ein Update hin. Diese Prüfung lässt sich unter **Einstellungen → Über & Updates** jederzeit abschalten; einzelne Versionen können zudem übersprungen werden.
+Die Update-Suche ist freiwillig: Der Einrichtungs-Assistent fragt beim ersten Start danach. Ist sie eingeschaltet, fragt FlowSort höchstens einmal alle 24 Stunden per HTTPS bei `Firmenflow/flowsort-releases` nach neuen Versionen und weist direkt in der App auf ein Update hin. Unter **Einstellungen → Über & Updates** lässt sie sich jederzeit ein- und ausschalten; einzelne Versionen können zudem übersprungen werden.
 
 ## Anbieter und Datenschutz
 
